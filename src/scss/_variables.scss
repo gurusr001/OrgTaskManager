@@ -1,0 +1,70 @@
+// Variables
+//
+// If you want to customize your project please uncomment and update one of the following variables.
+
+// Color system
+
+// scss-docs-start gray-color-variables
+$white:     #fff !default;
+$gray-base: #3c4b64 !default;
+$brand-blue: #0c3058 !default;
+$gray-100:  #ebedef !default;
+$gray-200:  #d8dbe0 !default;
+$gray-300:  #c4c9d0 !default;
+$gray-400:  #b1b7c1 !default;
+$gray-500:  #9da5b1 !default;
+$gray-600:  #8a93a2 !default;
+$gray-700:  #768192 !default;
+$gray-800:  #636f83 !default;
+$gray-900:  #4f5d73 !default;
+ $black:     #000015 !default;
+
+// fusv-disable
+ $primary-dark:  #2350DB !default;
+ $primary-base:  #3564F6 !default;
+ $primary-50:    #988fed !default;
+ $primary-25:    #ccc7f6 !default;
+
+// scss-docs-start theme-color-variables
+   $primary:       $primary-base !default;
+// Style anchor elements.
+
+ $link-color:                              $primary !default;
+ $link-decoration:                         underline !default;
+ $link-shade-percentage:                   20% !default;
+ $link-hover-color:                        shift-color($link-color, $link-shade-percentage) !default;
+ $link-hover-decoration:                   null !default;
+
+// stylelint-disable value-keyword-case
+$font-family-sans-serif:       Roboto, sans-serif, !default;
+ $font-size-root:              null !default;
+ $font-size-base:              1rem !default; // Assumes the browser default, typically `16px`
+ $font-size-sm:                $font-size-base * .875 !default;
+ $font-size-lg:                $font-size-base * 1.25 !default;
+
+ $font-weight-lighter:         lighter !default;
+ $font-weight-light:           300 !default;
+ $font-weight-normal:          400 !default;
+ $font-weight-medium:          500 !default;
+ $font-weight-semibold:        600 !default;
+ $font-weight-bold:            700 !default;
+ $font-weight-bolder:          bolder !default;
+
+ $font-weight-base:            $font-weight-normal !default;
+
+ $h1-font-size:                $font-size-base * 2.0 !default;
+ $h2-font-size:                $font-size-base * 1.9 !default;
+ $h3-font-size:                $font-size-base * 1.75 !default;
+ $h4-font-size:                $font-size-base * 1.5 !default;
+ $h5-font-size:                $font-size-base * 1.25 !default;
+ $h6-font-size:                $font-size-base !default;
+$legend-font-size:              1.60rem !default;
+$small-font-size:               0.87rem !default;
+$tiny-font-size:          0.86rem !default;
+$medium-font-sm:                1.3rem !default;
+
+ $btn-link-color:              $link-color !default;
+ $btn-link-hover-color:        $link-hover-color !default;
+$form-switch-width:               1.5em !default;
+ $modal-content-border-color:          $gray-100 !default;
+$sidebar-bg:                               $brand-blue !default;

@@ -1,0 +1,173 @@
+[
+    {
+        "name":"National Account Division (NAD)",
+        "value": "nad",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Social Statistics Division (SSD)",
+        "value": "ssd",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Economic Statistics Division (ESD)",
+        "value": "esd",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Price Statistics Division (PSD)",
+        "value": "psd",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Indian Statistical Service Cadre",
+        "value": "iss",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Subordinate Statistical Service Cadre",
+        "value": "sss",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Administration Wing",
+        "value": "adminwing",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Establishment",
+        "value": "estt",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Vigilance",
+        "value": "vigil",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Training Division",
+        "value": "trgd",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"National Statistical Systems Training Academy (NSSTA)",
+        "value": "nssta",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Policy Implementation & Monitoring Division (PIMD)",
+        "value": "pimd",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Computer Centre",
+        "value": "compcentre",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Coordination and Publication Division (CAP)",
+        "value": "capd",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Survey Coordination Division (SCD)",
+        "value": "scd",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Survey Design and Research Division (SDRD)",
+        "value": "sdrd",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Field Operations Division HQ-Delhi",
+        "value": "fod",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Data Processing Division (DPD)- HQ",
+        "value": "dpd",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Infrastructure and Project Monitoring Division (IPMD)",
+        "value": "ipmd",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"MPLADS",
+        "value": "mplads",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {
+        "name":"Integrated Finance Division",
+        "value": "dsifd",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {   "name":"IIICU",
+        "value": "iiicu",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {   "name":"SSPU",
+        "value": "sspu",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {   "name":"Official Language",
+        "value": "OL",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    },
+    {   "name":"IS Wing",
+        "value": "Iswing",
+        "kpi_data": "",
+        "kpi_date" : "",
+        "task_name": ""
+    }
+]

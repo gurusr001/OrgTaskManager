@@ -1,0 +1,14 @@
+[
+    {
+        "name":"View",
+        "value": "view"
+    },
+    {
+        "name":"Edit",
+        "value": "edit"
+    },
+    {
+        "name":"Dashboard",
+        "value": "dignitary"
+    }
+]

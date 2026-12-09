@@ -1,0 +1,48 @@
+// If you want to override variables do it here
+
+
+$enable-ltr: true;
+$enable-rtl: true;
+
+// Import CoreUI for React components library
+@import "@coreui/coreui/scss/coreui";
+
+// Import Chart.js custom tooltips styles
+// @import "@coreui/chartjs/scss/coreui-chartjs";
+
+@import "layout";
+// @import "example";
+
+// If you want to add custom CSS you can put it here.
+@import "custom";
+@import "variables";
+
+.btn-primary:hover{
+	color:$white;
+}
+.bg-primary-blue{
+	background-color:#321fdb !important;
+} 
+.page-item .page-link.active li a{
+	background-color:'#d3d3d3' !important;
+}
+.tooltip-content {
+	max-width: 300px; 
+}
+.tooltip-content span{
+	white-space: normal
+}
+.tooltip-content-dasboard{
+	max-width: 300px;
+	line-height: 1;
+	text-align: left;
+}
+.tooltip-content-dasboard span{
+	white-space: normal;
+	font-size: 14px;
+}
+.activityStyle a{
+	font-size: 14px;
+	font-weight: 600;
+}
+

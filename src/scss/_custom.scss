@@ -1,0 +1,103 @@
+@import "variables";
+
+// Here you can add other styles
+.primary-link-button{
+	text-decoration:none;
+	cursor:pointer;	
+}
+.widgetStats{
+	font-size: $legend-font-size;
+	h1{
+		font-size: $legend-font-size !important;
+	}
+	h3{
+		font-size: $medium-font-sm !important;
+	}
+	> small, .small{
+		font-size: $font-size-base;
+	}
+	.progress-bg{
+		background-color: $gray-100;
+	}
+	footer{
+		background-color: $gray-100;
+		min-height: 70px;
+		p{
+			font-size: $tiny-font-size;
+			margin-bottom: 5px;
+			&:last-child{
+				margin-bottom: 0;
+			}
+		}
+		
+	}
+}
+
+
+    .widgetStats {
+        small {
+            font-size: 16px;
+        }
+    }
+
+.f12{
+	font-size:12px;
+}
+.pagination > li a{
+	cursor: pointer;
+}
+.chartImages > div{
+	margin-top: auto;
+	margin-bottom: 25px;
+}
+.activity-hp-charts .slick-slide > div{
+	margin-right:10px;
+}
+.table-responsive table tr th, .table-responsive table tr td{
+	vertical-align: center;
+} 
+/*.activity-hp-charts .slick-slide > div:last-child{
+	margin:0px !important;
+}*/
+/*.activity-hp-charts{
+    width:100% !important;
+}*/
+.activity-hp-charts .slick-slide > div > .card{
+//    height:350px;
+}
+/*.sliderWrapper{
+	margin-right:0 !important;
+}*/
+
+/*.slickSlider .slick-slide .slick-active .card{
+	height:50% !important;
+}
+*/
+
+.activityDropdown{
+	max-width:350px;
+}
+.captcha-input{
+	width: 200px;
+    display: inline-block;
+    margin-left: 10px;
+}
+
+@include media-breakpoint-up(md) {
+	.login_wrapper{
+		width: 750px;
+	}
+	.kpititle{
+		max-width: 404px;
+		padding-right: 138px;
+	}
+	.kpititledg{
+		max-width: 404px;
+		padding-left: 85px;
+	}
+	.activity-hp-charts .chartWrap{
+		overflow:hidden;
+		height:558px;
+	}
+}
+
